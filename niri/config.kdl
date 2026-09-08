@@ -236,6 +236,50 @@ layout {
 spawn-at-startup "waybar"
 spawn-at-startup "nm-applet"
 spawn-at-startup "awww-daemon"
+
+workspace "5"
+workspace "4"
+workspace "3"
+workspace "2"
+workspace "1"
+
+spawn-at-startup "kitty"
+spawn-at-startup "chromium"
+spawn-at-startup "spotify-launcher"
+spawn-at-startup "discord"
+spawn-at-startup "steam"
+
+window-rule {
+    match app-id="kitty"
+    match at-startup=true
+    open-on-workspace "1"
+}
+
+window-rule {
+    match app-id="chromium"
+    match at-startup=true
+    open-on-workspace "2"
+}
+
+window-rule {
+    match app-id="Spotify"
+    match at-startup=true
+    open-on-workspace "3"
+}
+
+window-rule {
+    match app-id="discord"
+    match at-startup=true
+    open-on-workspace "4"
+}
+
+window-rule {
+    match app-id="steam"
+    match at-startup=true
+    open-on-workspace "5"
+}
+
+
 hotkey-overlay {
     skip-at-startup
 }
