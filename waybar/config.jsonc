@@ -2,6 +2,7 @@
     "layer": "top", // Waybar at top layer
     "height": 53,   // Waybar height (to be removed for auto height)
     "spacing": 0,   // Gaps between modules
+    "output": ["DP-1"],
     "margin": 0,    // Gap between bar and screen border
     // "reload_style_on_change": true,
 
