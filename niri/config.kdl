@@ -245,30 +245,40 @@ workspace "5"
 
 window-rule {
     match app-id="kitty" at-startup=true
+    open-maximized true
+    open-focused false
     open-on-workspace "1"
 }
 
 window-rule {
     match app-id="chromium" at-startup=true
+    open-maximized true
+    open-focused false
     open-on-workspace "2"
 }
 
 window-rule {
     match app-id="Spotify" at-startup=true
+    open-maximized true
+    open-focused false
     open-on-workspace "3"
 }
 
 window-rule {
     match app-id="discord" at-startup=true
+    open-maximized true
+    open-focused false
     open-on-workspace "4"
 }
 
 window-rule {
     match app-id="steam" at-startup=true
+    open-maximized true
+    open-focused false
     open-on-workspace "5"
 }
 
-spawn-at-startup "kitty"
+spawn-at-startup "kitty tmux"
 spawn-at-startup "chromium"
 spawn-at-startup "spotify-launcher"
 spawn-at-startup "discord"
