@@ -70,7 +70,7 @@ input {
 output "HDMI-A-1" {
     // off
     position x=0 y=0
-    scale 1
+    // scale 1
     mode "1920x1080@60.000"
 }
 

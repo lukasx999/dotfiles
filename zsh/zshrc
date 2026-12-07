@@ -51,6 +51,7 @@ export EDITOR="nvim"
 export VISUAL="nvim"
 # export TERM="tmux-256color"
 export PAGER="less"
+export PYTHONSTARTUP="~/dotfiles/startup.py"
 
 function gc! {
     git add . -A && git commit -am $1

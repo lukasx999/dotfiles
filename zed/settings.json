@@ -69,7 +69,7 @@
     "code_actions": true,
     "quick_actions": true,
   },
-  "disable_ai": true,
+  "disable_ai": false,
   "ui_font_weight": 400.0,
   "ensure_final_newline_on_save": false,
   "outline_panel": {
@@ -97,6 +97,7 @@
     },
   },
   "project_panel": {
+    "folder_indicator": "icon",
     "hide_hidden": false,
     "hide_root": true,
     "indent_guides": {
@@ -106,7 +107,6 @@
     "diagnostic_badges": false,
     "bold_folder_labels": true,
     "git_status": true,
-    "folder_icons": true,
     "file_icons": true,
     "entry_spacing": "standard",
     "dock": "left",

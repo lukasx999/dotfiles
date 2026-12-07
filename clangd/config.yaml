@@ -6,4 +6,4 @@ InlayHints:
   DeducedTypes: Yes
 
 CompileFlags:
-  Add: [-Wall, -Wextra, -pedantic, -std=c++23]
+  Add: [-Wall, -Wextra, -pedantic, -std=c23]
